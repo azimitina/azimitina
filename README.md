@@ -1,12 +1,10 @@
 ## Tina Azimi
 
-Senior full stack engineer based in Madrid, with 12 years of experience shipping React, TypeScript and Node.js products.
+Senior full stack engineer based in Madrid, with 12 years of experience shipping Node.js, React and TypeScript.
 
 I have built customer facing products and platforms for GTT Communications, Westfield, Macquarie Bank, THE ICONIC, NAB, IAG, Yahoo7 and Fox Sports.
 
 My core stack is React, TypeScript and Node.js. My recent work is applied AI in Python and FastAPI: retrieval (RAG), automated answer evaluation and LLM powered products.
-
-Available from January 2027 for senior and lead engineering roles, remote across Europe or based in Madrid.
 
 ### Featured work
 
